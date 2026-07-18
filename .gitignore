@@ -1,0 +1,17 @@
+# Lingkungan Virtual (Virtual Environment)
+venv/
+.venv/
+env/
+
+# Cache Python & File Terkompilasi
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Variabel Lingkungan Rahasia (Security Guardrail)
+.env
+.env.local
+.env.*.local
+
+# Database Vektor Lokal (Diubah Sesuai Instruksi)
+data/vector_store/
